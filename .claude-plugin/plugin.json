@@ -1,0 +1,12 @@
+{
+  "name": "open-ad-audit",
+  "version": "0.1.0",
+  "description": "A free audit of any brand's ads: what runs, what has run longest, the angles competitors use that you don't, landing pages that drop the ad's offer, missing ad tags, a ranked fix list and three briefs. No API key or account.",
+  "author": {
+    "name": "Mora AI",
+    "url": "https://www.mora-marketer.com"
+  },
+  "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit",
+  "license": "MIT",
+  "keywords": ["ads", "meta-ads", "ad-library", "competitor-research", "creative-audit", "marketing", "facebook-ads"]
+}

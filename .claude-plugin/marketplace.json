@@ -1,0 +1,14 @@
+{
+  "name": "mora-open",
+  "description": "Free, open-source ad skills from the team at Mora AI (mora-marketer.com)",
+  "owner": { "name": "Mora AI", "url": "https://www.mora-marketer.com" },
+  "plugins": [
+    {
+      "name": "open-ad-audit",
+      "source": "./",
+      "description": "A free audit of any brand's ads: what runs, what has run longest, the gaps against competitors, landing pages, tracking, a ranked fix list and three briefs. No API key or account.",
+      "license": "MIT",
+      "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit"
+    }
+  ]
+}

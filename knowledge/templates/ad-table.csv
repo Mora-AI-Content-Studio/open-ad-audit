@@ -1,0 +1,3 @@
+brand,ad_id,source,first_seen,last_seen,active,platforms,format,angle,hook,hook_source,offer,offer_type,proof,cta,stage,variants,catalogue,landing_url
+Example Tea Co (fictional),EX-0001,meta,2026-09-12,2026-12-05,yes,,video,problem-solution,Swap your second coffee,video-watched,15% off first order,discount,Review count shown,Shop now,cold,3,no,https://example.com/matcha
+Example Tea Co (fictional),EX-0002,meta,2026-11-20,2026-12-05,yes,,static,social-proof,"12,000 reviews, 4.8 stars",copy,,none,Review count shown,Learn more,warm,1,no,https://example.com/reviews

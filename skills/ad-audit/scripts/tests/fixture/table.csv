@@ -1,0 +1,7 @@
+brand,ad_id,source,first_seen,last_seen,active,platforms,format,angle,hook,hook_source,offer,offer_type,proof,cta,stage,variants,catalogue,landing_url
+Lumen Oil Co,1,meta,2026-09-09,2026-12-07,yes,,static,offer-led,Three olive oils for every pan,copy,20% off with code FIRST20,discount,,Shop now,cold,1,no,https://lumenoil.example/oils
+Lumen Oil Co,2,meta,2026-11-20,2026-12-07,yes,,video,social-proof,Chefs keep a bottle by the stove,thumbnail-only,Free shipping over $40,free-shipping,chefs,Shop now,cold,2,no,https://lumenoil.example/oils
+Lumen Oil Co,3,meta,2026-06-01,2026-07-15,no,,static,offer-led,Summer bundle,copy,two bottles one price,bundle,,Learn more,warm,3,no,https://lumenoil.example/bundle
+Lumen Oil Co,4,meta,2026-01-01,2026-12-07,yes,,carousel,other,Product catalogue,image,,none,,Shop now,retargeting,1,yes,https://lumenoil.example/
+Sizzle House,10,meta,2026-03-01,2026-12-07,yes,,video,founder-story,I started this in my kitchen,video-watched,,none,founder,Shop now,cold,1,no,https://sizzle.example/
+Sizzle House,11,meta,2026-10-15,2026-12-07,yes,,static,comparison,Seed oils vs olive oil,copy,,none,lab test,Learn more,cold,1,no,https://sizzle.example/compare
