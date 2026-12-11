@@ -8,5 +8,15 @@
   },
   "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit",
   "license": "MIT",
-  "keywords": ["ads", "meta-ads", "ad-library", "competitor-research", "creative-audit", "marketing", "facebook-ads"]
+  "keywords": [
+    "ads",
+    "meta-ads",
+    "ad-library",
+    "competitor-research",
+    "creative-audit",
+    "marketing",
+    "facebook-ads"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/Mora-AI-Content-Studio/open-ad-audit"
 }
