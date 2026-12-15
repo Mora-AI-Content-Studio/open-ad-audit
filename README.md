@@ -23,18 +23,18 @@ What a report opens with (an invented brand):
 
 ## The skill
 
-| Step          | What happens                                                                                                                                              |
-| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| First look    | Reads the brand's site and three competitors' sites: the offer, the main claim, the proof, and which ad tags each site carries. No setup.                 |
-| Collect       | Gives you one Meta Ad Library link per brand. You open each one, scroll and save the page (about three minutes a brand). The pages stay on your computer. |
-| Tag           | Reads every ad and tags its angle, hook, offer, proof, call to action and format from a fixed list, so runs compare.                                      |
-| Score         | Days running per ad (a sign the advertiser keeps paying for it, not proof it works), the angle and offer mix, new ads in the last 30 days, and the longest-running ads.          |
-| Compare       | The angles, formats and offers each competitor runs that the brand doesn't, and the questions in its reviews and FAQ that no ad answers.                  |
-| Landing pages | Checks that each ad's landing page carries the ad's offer, with prices as plain text.                                                                     |
-| Fixes         | A ranked fix list where every fix points to its evidence, then three briefs with Meta copy in the brand's own words.                                      |
-| Rerun         | Saves everything so next month's run shows new ads, stopped ads and angles that moved.                                                                    |
+| Step | What happens | Files |
+| --- | --- | --- |
+| First look | Reads the brand's site and three competitors' sites: the offer, the main claim, the proof, and which ad tags each site carries. No setup. | [tracking_check.py](skills/ad-audit/scripts/tracking_check.py), [tracking.md](skills/ad-audit/references/tracking.md) |
+| Collect | Gives you one Meta Ad Library link per brand. You open each one, scroll and save the page (about three minutes a brand). The pages stay on your computer. | [collect_pack.py](skills/ad-audit/scripts/collect_pack.py), [parse_saved_library.py](skills/ad-audit/scripts/parse_saved_library.py), [collect.md](skills/ad-audit/references/collect.md) |
+| Tag | Reads every ad and tags its angle, hook, offer, proof, call to action and format from a fixed list, so runs compare. | [tags.md](skills/ad-audit/references/tags.md) |
+| Score | Days running per ad (a sign the advertiser keeps paying for it, not proof it works), the angle and offer mix, new ads in the last 30 days, and the longest-running ads. | [score_ads.py](skills/ad-audit/scripts/score_ads.py), [days running](knowledge/method/days-running-as-a-signal.md) |
+| Compare | The angles, formats and offers each competitor runs that the brand doesn't, and the questions in its reviews and FAQ that no ad answers. | [questions no ad answers](knowledge/method/questions-no-ad-answers.md), [ideas that differ](knowledge/method/ideas-that-differ.md) |
+| Landing pages | Checks that each ad's landing page carries the ad's offer, with prices as plain text. | [page_check.py](skills/ad-audit/scripts/page_check.py) |
+| Fixes | A ranked fix list where every fix points to its evidence, then three briefs with Meta copy in the brand's own words. | [report.md](skills/ad-audit/references/report.md), [brief template](knowledge/templates/brief.md) |
+| Rerun | Saves everything so next month's run shows new ads, stopped ads and angles that moved. | [score_ads.py --prev](skills/ad-audit/scripts/score_ads.py), [rerun log](knowledge/templates/rerun-log.csv) |
 
-After the audit, open `ads/report.md` for the findings and fixes, and `ads/briefs/` for the briefs.
+The whole run is [`skills/ad-audit/SKILL.md`](skills/ad-audit/SKILL.md); the Files column links what each step reads or runs. After the audit, open `ads/report.md` for the findings and fixes, and `ads/briefs/` for the briefs.
 
 ### Install (Claude Code)
 
