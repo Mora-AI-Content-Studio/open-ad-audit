@@ -39,16 +39,16 @@ The whole run is [`skills/ad-audit/SKILL.md`](skills/ad-audit/SKILL.md); the Fil
 ### Install (Claude Code)
 
 ```
-/plugin marketplace add Mora-AI-Content-Studio/open-ad-audit
-/plugin install open-ad-audit@mora-open
+/plugin marketplace add Mora-AI-Content-Studio/mora-plugins
+/plugin install open-ad-audit@mora-ai
 ```
 
 Then ask: "audit the ads for example.com and its competitors". Or type `/open-ad-audit:ad-audit`.
 
-The same skill is also in Mora AI's plugin marketplace, next to Mora's other Claude plugins:
-`/plugin marketplace add Mora-AI-Content-Studio/mora-plugins`, then `/plugin install open-ad-audit@mora-ai`
-([mora-plugins](https://github.com/Mora-AI-Content-Studio/mora-plugins)). More about it on
-[mora-marketer.com/open-source](https://www.mora-marketer.com/open-source?utm_source=open-ad-audit&utm_medium=github&utm_content=install).
+[mora-plugins](https://github.com/Mora-AI-Content-Studio/mora-plugins) is Mora AI's marketplace, with Mora's other
+Claude plugins beside this one. This repository also works as a marketplace on its own
+(`/plugin marketplace add Mora-AI-Content-Studio/open-ad-audit`, then `/plugin install open-ad-audit@mora-open`).
+More about it on [mora-marketer.com/open-source](https://www.mora-marketer.com/open-source?utm_source=open-ad-audit&utm_medium=github&utm_content=install).
 
 Other agents: clone this repo, point your agent at `skills/ad-audit/SKILL.md` and ask it to follow it. The helper
 scripts need Python 3 and nothing else. Their tests: `python3 -I skills/ad-audit/scripts/tests/test_scripts.py`.
