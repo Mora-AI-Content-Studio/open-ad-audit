@@ -8,7 +8,7 @@
       "source": "./",
       "description": "A free audit of any brand's ads: what runs, what has run longest, the gaps against competitors, landing pages, tracking, a ranked fix list and three briefs. No API key or account.",
       "license": "MIT",
-      "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit"
+      "homepage": "https://github.com/mora-marketer/open-ad-audit"
     }
   ]
 }

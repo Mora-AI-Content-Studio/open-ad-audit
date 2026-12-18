@@ -6,7 +6,7 @@
     "name": "Mora AI",
     "url": "https://www.mora-marketer.com"
   },
-  "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit",
+  "homepage": "https://github.com/mora-marketer/open-ad-audit",
   "license": "MIT",
   "keywords": [
     "ads",
@@ -18,5 +18,5 @@
     "facebook-ads"
   ],
   "icon": ".claude-plugin/icon.png",
-  "repository": "https://github.com/Mora-AI-Content-Studio/open-ad-audit"
+  "repository": "https://github.com/mora-marketer/open-ad-audit"
 }

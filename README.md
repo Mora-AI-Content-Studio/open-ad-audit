@@ -39,21 +39,21 @@ The whole run is [`skills/ad-audit/SKILL.md`](skills/ad-audit/SKILL.md); the Fil
 ### Install (Claude Code)
 
 ```
-/plugin marketplace add Mora-AI-Content-Studio/mora-plugins
+/plugin marketplace add mora-marketer/plugins
 /plugin install open-ad-audit@mora-ai
 ```
 
 Then ask: "audit the ads for example.com and its competitors". Or type `/open-ad-audit:ad-audit`.
 
-[mora-plugins](https://github.com/Mora-AI-Content-Studio/mora-plugins) is Mora AI's marketplace, with Mora's other
+[mora-marketer/plugins](https://github.com/mora-marketer/plugins) is Mora AI's marketplace, with Mora's other
 Claude plugins beside this one. This repository also works as a marketplace on its own
-(`/plugin marketplace add Mora-AI-Content-Studio/open-ad-audit`, then `/plugin install open-ad-audit@mora-open`).
+(`/plugin marketplace add mora-marketer/open-ad-audit`, then `/plugin install open-ad-audit@mora-open`).
 More about it on [mora-marketer.com/open-source](https://www.mora-marketer.com/open-source?utm_source=open-ad-audit&utm_medium=github&utm_content=install).
 
 ### Install (Codex, Cursor and other agents)
 
 ```bash
-npx skills add Mora-AI-Content-Studio/open-ad-audit
+npx skills add mora-marketer/open-ad-audit
 ```
 
 The [skills installer](https://github.com/vercel-labs/skills) finds the agents on your machine; pass `-a codex` or
