@@ -50,7 +50,14 @@ Claude plugins beside this one. This repository also works as a marketplace on i
 (`/plugin marketplace add Mora-AI-Content-Studio/open-ad-audit`, then `/plugin install open-ad-audit@mora-open`).
 More about it on [mora-marketer.com/open-source](https://www.mora-marketer.com/open-source?utm_source=open-ad-audit&utm_medium=github&utm_content=install).
 
-Other agents: clone this repo, point your agent at `skills/ad-audit/SKILL.md` and ask it to follow it. The helper
+### Install (Codex, Cursor and other agents)
+
+```bash
+npx skills add Mora-AI-Content-Studio/open-ad-audit
+```
+
+The [skills installer](https://github.com/vercel-labs/skills) finds the agents on your machine; pass `-a codex` or
+`-a cursor` to choose. Or clone this repo, point your agent at `skills/ad-audit/SKILL.md` and ask it to follow it. The helper
 scripts need Python 3 and nothing else. Their tests: `python3 -I skills/ad-audit/scripts/tests/test_scripts.py`.
 
 ## The knowledge base
